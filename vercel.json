@@ -1,42 +1,4 @@
 {
-  "cleanUrls": false,
-  "trailingSlash": true,
-  "rewrites": [
-    {
-      "source": "/tebing-tinggi/",
-      "destination": "/tebing-tinggi/index.html"
-    },
-    {
-      "source": "/penggalangan/",
-      "destination": "/penggalangan/index.html"
-    },
-    {
-      "source": "/pagurawan/",
-      "destination": "/pagurawan/index.html"
-    },
-    {
-      "source": "/bandar-khalifah/",
-      "destination": "/bandar-khalifah/index.html"
-    },
-    {
-      "source": "/dolok-masihul/",
-      "destination": "/dolok-masihul/index.html"
-    },
-    {
-      "source": "/marelan/",
-      "destination": "/marelan/index.html"
-    },
-    {
-      "source": "/info-berlangganan/",
-      "destination": "/info-berlangganan/index.html"
-    },
-    {
-      "source": "/cek-coverage-area/",
-      "destination": "/cek-coverage-area/index.html"
-    },
-    {
-      "source": "/lokasi/",
-      "destination": "/lokasi/index.html"
-    }
-  ]
+  "cleanUrls": true,
+  "trailingSlash": true
 }
