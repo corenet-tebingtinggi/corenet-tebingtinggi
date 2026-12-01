@@ -1,0 +1,2 @@
+CORENET MARKETING
+Upload isi folder ZIP ke root hosting statis. Gunakan nama proyek/subdomain corenet-tebingtinggi jika tersedia. Bisa juga ditempatkan dalam folder /corenet-tebingtinggi/. Semua tautan internal relatif. Tidak membutuhkan database. Google Maps iframe menggunakan pencarian alamat; tombol di halaman lokasi menggunakan tautan asli yang diberikan. Periksa pin peta setelah deploy. WhatsApp mengarah ke 6282164192305. Harga sesuai brosur.
