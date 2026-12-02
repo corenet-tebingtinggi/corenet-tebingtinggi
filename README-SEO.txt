@@ -1,0 +1,1 @@
+Upload isi ZIP ke root repository yang sudah ada. Jangan hapus file verifikasi Google, assets, atau vercel.json. Patch berbasis V3, cek perubahan lokal sebelum overwrite. Halaman /tebing-tinggi/ tetap tersedia tetapi canonical ke homepage karena isinya hampir sama.
